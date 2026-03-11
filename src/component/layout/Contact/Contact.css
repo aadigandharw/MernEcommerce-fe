@@ -1,0 +1,93 @@
+.contactContainer {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg,#667eea,#764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Contact Card */
+
+.contactCard {
+  background: white;
+  padding: 50px;
+  border-radius: 12px;
+  width: 400px;
+  max-width: 90%;
+  text-align: center;
+
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+
+  animation: contactAnimation 1.5s ease;
+}
+
+/* Heading */
+
+.contactCard h4 {
+  margin-bottom: 10px;
+}
+
+/* Text */
+
+.contactText {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* Mail Button */
+
+.mailBtn {
+  text-decoration: none;
+}
+
+.mailBtn button {
+  padding: 10px 20px;
+  font-size: 0.95rem;
+}
+
+/* Social Links */
+
+.socialLinks {
+  margin-top: 25px;
+}
+
+.socialLinks a {
+  margin: 0 10px;
+}
+
+.socialLinks svg {
+  font-size: 35px;
+  color: #555;
+  transition: transform 0.3s;
+}
+
+.socialLinks svg:hover {
+  transform: scale(1.2);
+}
+
+/* Animation */
+
+@keyframes contactAnimation {
+
+  from {
+    transform: translateY(60px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width:600px){
+
+  .contactCard{
+    padding:30px;
+  }
+
+}
